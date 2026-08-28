@@ -1,0 +1,3 @@
+Git is a version control system.
+It tracks changes in source code.
+It helps developers collaborate easily.
